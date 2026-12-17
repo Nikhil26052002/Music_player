@@ -57,97 +57,97 @@ const songs = [
         title: "Harry Potter Theme",
         artist: "John Williams",
         audio: "songs/song1.mpeg",
-        cover: "images/song1.jpeg"
+        cover: "./song1.jpeg"
     },
     {
         title: "One Piece Theme",
         artist: "Hiroshi Kitadani",
         audio: "songs/song2.mp3",
-        cover: "images/song2.jpg"
+        cover: "./song2.jpg"
     },
     {
         title: "Ye Maya Chesave",
         artist: "Chinmayi",
         audio: "songs/song3.mp3",
-        cover: "images/song3.jpeg"
+        cover: "./song3.jpeg"
     },
     {
         title: "Chinni Gundello",
         artist: "Sathya Yamini",
         audio: "songs/song4.mp3",
-        cover: "images/song4.jpeg"
+        cover: "./song4.jpeg"
     },
     {
         title: "Rajasaab Theme",
         artist: "Sanjith Hegde",
         audio: "songs/song5.mp3",
-        cover: "images/song5.jpeg"
+        cover: "./song5.jpeg"
     },
     {
         title: "Thee Thalapathy",
         artist: "Rahul Nambiar",
         audio: "songs/song6.mp3",
-        cover: "images/song6.jpeg"
+        cover: "./song6.jpeg"
     },
     {
         title: "Prema Swaramulalo",
         artist: "A.R.Rahman",
         audio: "songs/song7.mpeg",
-        cover: "images/song7 (1).jpeg",
+        cover: "./song7 (1).jpeg",
     },
     {
         title: "OG Firestrom",
         artist: "Thaman.S",
         audio: "songs/song8.mpeg",
-        cover: "images/song8.jpeg"
+        cover: "./song8.jpeg"
     },
     {
         title: "Ninnu Kori Title Song",
         artist: "Arun Gopan",
         audio: "songs/song9.mp3",
-        cover: "images/song9.jpeg"
+        cover: "./song9.jpeg"
     },
     {
         title: "Violin Song",
         artist: "David Simon",
         audio: "songs/song10.mp3",
-        cover: "images/song10.jpeg"
+        cover: "./song10.jpeg"
     },
     {
         title: "Prema Velluva",
         artist: "Mickey",
         audio: "songs/song11.mpeg",
-        cover: "images/song11.jpeg"
+        cover: "./song11.jpeg"
     },
     {
         title: "My World Is Flying",
         artist: "Devi Sri Prasad",
         audio: "songs/song12.mpeg",
-        cover: "images/song12.jpeg"
+        cover: "./song12.jpeg"
     },
     {
         title: "Anaganaga Oka Uru",
         artist: "Sherya Ghoshal",
         audio: "songs/song13.mpeg",
-        cover: "images/song13.jpeg"
+        cover: "./song13.jpeg"
     },
     {
         title: "Fear Song",
         artist: "Anirudh Ravichandhar",
         audio: "songs/song14.mp3",
-        cover: "images/song14.jpeg"
+        cover: "./song14.jpeg"
     },
     {
         title: "Nee Paata Madhuram",
         artist: "Anirudh Ravichandhar",
         audio: "songs/song15.mpeg",
-        cover: "images/song15.jpeg"
+        cover: "./song15.jpeg"
     },
     {
         title: "Hey Nenila",
         artist: "Sruthi Ranjani",
         audio: "songs/song16.mp3",
-        cover: "images/song16.jpeg"
+        cover: "./song16.jpeg"
     },
 
 ];
